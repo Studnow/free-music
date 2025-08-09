@@ -1,0 +1,20 @@
+<div class="card {{cardClass}}">
+  {{#if cardPicture}}
+  <figure>
+    {{>picture picture}}
+  </figure>
+  {{/if}}
+  <div class="{{cardBodyClass}}">
+    {{#if cardHeading.title}}
+    <h3 class="{{cardHeading.classTitle}}">{{cardHeading.title}}</h3>
+    {{/if}}
+    {{#if cardHeading.description}}
+    <p class="{{cardHeading.classDesc}}">{{cardHeading.description}}</p>
+    {{/if}}
+    {{#if cardActions}}
+    <div class="card-actions {{cardBtn.cardActionsClass}}">
+      {{>button button}}
+    </div>
+    {{/if}}
+  </div>
+</div>

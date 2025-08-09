@@ -1,0 +1,28 @@
+#hero-slider .splide__arrow {
+  @apply !w-12 !h-12 !rounded-none !bg-transparent 2xl:!top-1/2 md:!top-[29%] lg:!top-[25%] top-full;
+  border: 1px solid oklch(var(--s)) !important;
+}
+
+#hero-slider .splide__arrow--prev {
+  @apply xl:!left-4 2xl:!left-2;
+}
+
+#hero-slider .splide__arrow--next {
+  @apply md:!right-4 2xl:!right-2;
+}
+
+.splide__arrow {
+  @apply !bg-primary md:!w-14 md:!h-14;
+}
+.splide__arrow svg {
+  @apply md:!w-10 md:!h-10;
+}
+/* .splide__arrow--prev {
+  @apply !-left-4 md:!-left-6;
+}
+.splide__arrow--next {
+  @apply !-right-4 md:!-right-6;
+} */
+.card .btn svg {
+  @apply text-base-100 hover:!text-secondary transition-all ease-in-out duration-75;
+}
